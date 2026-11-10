@@ -1,3 +1,7 @@
+################### search for a file #####################################
+
+find ~/-type f -name "file"
+
 ################### temporary file removal similar to cleanmgr #####################################
 
 sudo apt clean # remove all cache installation files
@@ -58,7 +62,7 @@ sudo apt --fix-broken install
 ##################### clamav ######################################################################
 
 # install
-s#udo apt install clamav
+#sudo apt install clamav
 sudo apt install -y clamav clamav-daemon clamav-freshclam
 
 # scan home directory
@@ -180,6 +184,8 @@ firefox --private-window
 #####################################################################################################
 
 # format drive with 0's (drive is e.g. sda)
-sudo shred -n 2 -z -v /dev/sda
+sudo dd if=/dev/zero of=/dev/sda status=progress
+
+# sudo shred -n 2 -z -v /dev/sda
 
 # cat /dev/zero > /dev/sda
