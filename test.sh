@@ -82,6 +82,9 @@ echo "Cleaning up..."
 sudo apt autoclean -y
 sudo apt autoremove -y
 
+echo "Clearing RAM Cache (PageCache, dentries, and inodes)..."
+echo 3 > /proc/sys/vm/drop_caches
+
 sudo journalctl --vacuum-size=100M # restrict total log file size to 100MB
 sudo journalctl --vacuum-time=7d # restrict logs to be no older than 7 days
 
@@ -99,10 +102,16 @@ sudo systemctl start clamav-freshclam
 # sudo clamdscan --fdpass --multiscan --recursive --infected /
 
 # clear history of terminal
-history -c
+#set -o history
+#history -c
+#history -w
+sudo rm -rf ~/.bash_history
+sudo rm -rf $HOME/.bash_history
+sudo rm -rf $HOME/.zsh_history
+sudo rm -rf $HOME/.history
 
 # Prompt the user for input
-read -p "Do you want to run a Clamdscan? (y/n): " choice
+read -t 5 -p "Do you want to run a Clamdscan? (y/n): " choice
 
 # Convert input to lowercase to handle 'Y' or 'y'
 choice=$(echo "$choice" | tr '[:upper:]' '[:lower:]')

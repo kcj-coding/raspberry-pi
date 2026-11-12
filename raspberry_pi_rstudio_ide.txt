@@ -2,6 +2,16 @@
 
 find ~/-type f -name "file"
 
+################### search for a name #####################################
+
+find ~/ -name "file"
+
+################### see what would get installed #####################################
+
+apt install -s libreoffice
+apt install -s libreoffice-writer
+apt install -s libreoffice-calc
+
 ################### temporary file removal similar to cleanmgr #####################################
 
 sudo apt clean # remove all cache installation files
