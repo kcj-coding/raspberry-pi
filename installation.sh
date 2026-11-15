@@ -58,9 +58,21 @@ sudo apt install -y $HOME/Downloads/docker-*.deb
 echo " -------------------------- "
 echo " Installing Spyder IDE..."
 echo " -------------------------- "
-
+sudo apt install -y python3 -m pip install pyenv
 sudo apt install -y python3-venv pyqt5-dev-tools
 sudo python3 -m pip install spyder
+
+echo " -------------------------- "
+echo " Installing vscode..."
+echo " -------------------------- "
+sudo apt install -y python3 -m pip install pyenv
+sudo snap install --classic code
+code --install-extension ms-python.python
+code --install-extension ms-python.vscode-pylance
+code --install-extension ms-python.black-formatter
+code --install-extension eamodio.gitlens
+code --install-extension streetsidesoftware.code-spell-checker
+code --install-extension ms-azuretools.vscode-docker
 
 echo " -------------------------- "
 echo " Create Python .venv and install packages..."
@@ -105,11 +117,11 @@ echo " -------------------------- "
 
 sudo dpkg --add-architecture i386
 sudo mkdir -pm755 /etc/apt/keyrings
-sudo apt install winetricks
+sudo apt install -y winetricks
 wget -O - https://dl.winehq.org/wine-builds/winehq.key | sudo gpg --dearmor -o /etc/apt/keyrings/winehq-archive.key -
 sudo wget -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/noble/winehq-noble.sources
 sudo apt update
-sudo apt install --install-recommends winehq-stable
+sudo apt install -y --install-recommends winehq-stable
 
 echo " -------------------------- "
 echo " Installing Libre writer and calc..."
