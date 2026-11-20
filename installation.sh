@@ -39,7 +39,7 @@ echo " -------------------------- "
 echo " Installing Rstudio..."
 echo " -------------------------- "
 
-sudo apt install -y libcurl4-openssl-dev libssl-dev libxml2-dev libfontconfig1-dev libharfbuzz-dev libfribidi-dev
+sudo apt install -y libcurl4-openssl-dev libssl-dev libxml2-dev libfontconfig1-dev libharfbuzz-dev libfribidi-dev libfreetype6-dev libpng-dev libtiff5-dev libjpeg-dev libpq-dev
 
 wget -P $HOME/Downloads https://download1.rstudio.org/electron/jammy/amd64/rstudio-2026.11.0-203-amd64.deb
 
@@ -58,6 +58,7 @@ sudo apt install -y $HOME/Downloads/docker-*.deb
 echo " -------------------------- "
 echo " Installing Spyder IDE..."
 echo " -------------------------- "
+
 sudo apt install -y python3 -m pip install pyenv
 sudo apt install -y python3-venv pyqt5-dev-tools
 sudo python3 -m pip install spyder
@@ -65,6 +66,7 @@ sudo python3 -m pip install spyder
 echo " -------------------------- "
 echo " Installing vscode..."
 echo " -------------------------- "
+
 sudo apt install -y python3 -m pip install pyenv
 sudo snap install --classic code
 code --install-extension ms-python.python
@@ -129,6 +131,12 @@ echo " -------------------------- "
 
 sudo apt install -y libreoffice-writer
 sudo apt install -y libreoffice-calc
+
+echo " -------------------------- "
+echo " Installing Kolourpaint..."
+echo " -------------------------- "
+# sudo apt install -y pinta
+sudo apt install -y kolourpaint
 
 echo "Cleaning up..."
 sudo apt autoclean -y
