@@ -1,5 +1,7 @@
 #!/bin/bash
 
+# bash git_commands.sh
+
 # specify a folder to search then for every subfolder update to the latest main
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -42,6 +44,17 @@ echo "git add <files> or git add"
 echo 'git commit --amend'
 echo "wq: and press enter key"
 echo "git push --force-with-lease"
+
+echo ""
+echo "=========================================="
+echo "          To make good PR                 "
+echo "=========================================="
+echo ""
+echo "Explain why the change is needed"
+echo "What the point of the change is"
+echo "For QA: explain thought process"
+echo "For QA: why is this change safe"
+echo "For QA: what is the risk"
 
 echo ""
 echo "=========================================="
