@@ -35,7 +35,6 @@ over_voltage_delta=50000
 
 force_turbo=1
 
-
 # check gpu speed
 watch -n 1 vcgencmd measure_clock arm
 

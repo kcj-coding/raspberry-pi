@@ -1,5 +1,7 @@
 #!/bin/bash
 
+# bash git_update1.sh
+
 # for subfolders in a folder, loop through these and update the git repo to the latest version (if on a branch return to that same branch)
 
 read -p "Enter the full folder location: " usr_fldr
