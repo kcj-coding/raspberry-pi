@@ -32,7 +32,7 @@ for dir in "$usr_fldr"/*/; do
             if [ -n "$orig_branch" ] && [ "$orig_branch" != "main" ]; then
                 echo ""
                 echo "Switching back to '$orig_branch' and rebasing..."
-                git -C "$dir" switch "$orig_branch" && git -C "$dir" rebase main
+                git -C "$dir" switch "$orig_branch" && git -C "$dir" rebase main --autostash
             fi
         else
             echo ""

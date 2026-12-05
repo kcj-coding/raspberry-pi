@@ -59,14 +59,6 @@ wget -P $HOME/Downloads https://desktop.docker.com/linux/main/amd64/docker-deskt
 sudo apt install -y $HOME/Downloads/docker-*.deb
 
 echo " -------------------------- "
-echo " Installing Spyder IDE..."
-echo " -------------------------- "
-
-sudo apt install -y python3 -m pip install pyenv
-sudo apt install -y python3-venv pyqt5-dev-tools
-sudo python3 -m pip install spyder
-
-echo " -------------------------- "
 echo " Installing vscode..."
 echo " -------------------------- "
 
@@ -87,7 +79,12 @@ echo "Location is $(pwd)"
 sudo python3 -m venv .venv
 source .venv/bin/activate
 
-pip install datetime docx geopandas glob2 keras logging matplotlib numpy pandas pylatex pypdf pytest scipy selenium shapely scikit-learn statsmodels streamlit tensorflow --ignore-requires-python
+python3 -m pip install datetime docx geopandas glob2 keras logging matplotlib numpy pandas pylatex pypdf pytest scipy selenium shapely scikit-learn statsmodels streamlit tensorflow --ignore-requires-python
+
+# run spyder within the .venv
+sudo apt install -y python3 -m pip install pyenv
+sudo apt install -y python3-venv pyqt5-dev-tools
+sudo python3 -m pip install spyder
 
 deactivate
 

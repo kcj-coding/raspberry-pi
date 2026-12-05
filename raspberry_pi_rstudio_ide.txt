@@ -202,6 +202,11 @@ firefox --private-window
 
 #####################################################################################################
 
+# remove software
+sudo apt purge spyder
+
+#####################################################################################################
+
 # format drive with 0's (drive is e.g. sda)
 sudo dd if=/dev/zero of=/dev/sda status=progress
 
