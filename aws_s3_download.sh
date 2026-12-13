@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# run with
+# bash aws_s3_download.sh
+
 # "=========================================="
 # "          Prerequisites                   "
 # "=========================================="
@@ -29,13 +32,29 @@
 # "          Bash script                     "
 # "=========================================="
 
+# set the environment
+ENV = development
+
 # get the user profile
 read -p "Enter your user profile:" usr_input
 default="--profile {your_profile}"
 usr_profile=${usr_input:-$default}
 
-# set the environment
-ENV = development
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+echo "Current directory is: $SCRIPT_DIR"
+echo ""
+echo "Files will be saved in: 
+$SCRIPT_DIR/parquet 
+and: 
+$SCRIPT_DIR/csv"
+
+# remove any folders or files in the output locations
+if [ -d "$SCRIPT_DIR/parquet" ]; then
+    find "$SCRIPT_DIR/parquet" -mindepth 1 -delete
+
+if [ -d "$SCRIPT_DIR/csv" ]; then
+    find "$SCRIPT_DIR/csv" -mindepth 1 -delete
 
 # retrieve e.g. delta tables (parquet files) and save to parquet folder in current directory
 for t in table1 table2; do
