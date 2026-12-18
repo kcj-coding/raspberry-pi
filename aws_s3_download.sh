@@ -41,6 +41,7 @@ default="--profile {your_profile}"
 usr_profile=${usr_input:-$default}
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+OUTPUT_DIR="$HOME/Desktop"
 
 echo "Current directory is: $SCRIPT_DIR"
 echo ""
