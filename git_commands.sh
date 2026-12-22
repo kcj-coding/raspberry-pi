@@ -9,13 +9,16 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 OUTPUT_DIR="$HOME/Desktop"
 
 dt=$(date '+%d/%m/%Y %H:%M:%S')
+dt_save=$(date '+%d%m%Y_%H%M%S')
 
 read -p "Enter the branch name: " branch # any spaces (whitespace) become - dashes
 echo ""
 read -p "Enter the commit message: " message
 echo ""
 
-branch="${branch//[[:punct:]]/}" #"$branch" | tr -d '[:punct:]'
+branch=$(echo "$branch" | tr -s '-')
+
+branch=$(echo "$branch" | tr -d "[.,/\\\=\+\{\[\]\}\!\@\#\$\%\^\*\'\\\(\)]") #"${branch//[[:punct:]]/}" #"$branch" | tr -d '[:punct:]'
 
 {
 echo "$dt"
@@ -104,8 +107,8 @@ echo "     What any new tests check             "
 echo "     The risk the change represents       "
 echo "------------------------------------------"
 
-} | tee "$OUTPUT_DIR/git_commands.txt" #"$SCRIPT_DIR/git_commands_output.txt"
+} | tee "$OUTPUT_DIR/git_commands_$dt_save.txt" #"$SCRIPT_DIR/git_commands_output.txt"
 
 echo ""
-echo "file saved to $OUTPUT_DIR/git_commands.txt" #"$SCRIPT_DIR/git_commands_output.txt"
+echo "file saved to $OUTPUT_DIR/git_commands_$dt_save.txt" #"$SCRIPT_DIR/git_commands_output.txt"
 echo ""

@@ -6,9 +6,10 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 OUTPUT_DIR="$HOME/Desktop"
 
 dt=$(date '+%d/%m/%Y %H:%M:%S')
+dt_save=$(date '+%d%m%Y_%H%M%S')
 
 # ask user for input
-read -p "Enter the ticket issue url:" ticket_issue
+read -p "Enter the ticket issue url: " ticket_issue
 echo ""
 echo "Do you have a pull request - enter y for yes or n for no"
 echo ""
@@ -18,7 +19,7 @@ choice=$(echo "$choice" | tr '[:upper:]' '[:lower:]')
 
 if [ "$choice" = "y" ]; then
 	echo ""
-	read -p "Enter the pull request url:" pull_req
+	read -p "Enter the pull request url: " pull_req
 fi
 
 echo ""
@@ -87,7 +88,7 @@ Priority should be given to keeping code and functions consistent across the rep
 
 	echo ""
 
-	} | tee "$OUTPUT_DIR/git_llm_examples.txt" # "$SCRIPT_DIR/git_llm_examples.txt"
+	} | tee "$OUTPUT_DIR/git_llm_examples_$dt_save.txt" # "$SCRIPT_DIR/git_llm_examples.txt"
 
 elif [ "$choice"  = "y" ]; then
 	{
@@ -138,7 +139,7 @@ Priority should be given to keeping code and functions consistent across the rep
 
 	echo ""
 
-	} | tee "$OUTPUT_DIR/git_llm_examples.txt" # "$SCRIPT_DIR/git_llm_examples.txt"
+	} | tee "$OUTPUT_DIR/git_llm_examples_$dt_save.txt" # "$SCRIPT_DIR/git_llm_examples.txt"
 
 	echo ""
 
