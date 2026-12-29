@@ -42,9 +42,9 @@ if [ "$choice" = "n" ]; then
 
 Provide the simplest approach which requires the minimum amount of time, learning and effort to implement and make it as concise as possible. Do not add any extra steps. Stick to the ticket brief. Make use of any existing functions in the repo. Keep any changes in the same style as similar code found in the repo.
 
-Do not run any bash scripts. You can web fetch urls. d#Do not run anything and do not test anything. Do not make any code changes to any existing files. Do not download any files. Do not commit any changes. Do not push or make pull requests.
+Do not run any bash scripts. You can web fetch urls. Do not run anything and do not test anything. Do not make any code changes to any existing files. Do not download any files. Do not commit any changes. Do not push or make pull requests.
 
-Just provide clear, simple, step-by-step example code only. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where and how it works. Do not skip over any details or steps. Make everything clear and apparent.
+Just provide clear, simple, step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear and apparent.
 
 Provide two examples of how to make each change of the required adjustment and for each change explain how it works. Also explain what the difference is between the two approaches and which is preferred and why.
 
@@ -62,7 +62,7 @@ Provide the simplest approach which requires the minimum amount of time, learnin
 
 Do not run any bash scripts. You can web fetch urls. Do not run anything and do not test anything. Do not make any code changes to any existing files. Do not download any files. Do not commit any changes. Do not push or make pull requests.
 
-Just provide clear, simple, step-by-step example code only. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where and how it works. Do not skip over any details or steps. Make everything clear and apparent.
+Just provide clear, simple, step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear and apparent.
 
 Provide two examples of how to make each change of the required adjustment and for each change explain how it works. Also explain what the difference is between the two approaches and which is preferred and why.
 
@@ -80,7 +80,7 @@ Provide the simplest approach which requires the minimum amount of time, learnin
 
 Do not run any bash scripts. You can web fetch urls. Do not run anything and do not test anything. Do not make any code changes to any existing files. Do not download any files. Do not commit any changes. Do not push or make pull requests.
 
-Just provide clear, simple, step-by-step example code only. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where and how it works. Do not skip over any details or steps. Make everything clear and apparent.
+Just provide clear, simple, step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear and apparent.
 
 Provide two examples of how to make each change of the required adjustment and for each change explain how it works. Also explain what the difference is between the two approaches and which is preferred and why.
 
@@ -104,7 +104,7 @@ Do not add any extra steps. Stick to the ticket brief. Make use of any existing 
 
 Do not run any bash scripts. You can web fetch urls. Do not run anything and do not test anything. Do not make any code changes to any existing files. Do not download any files. Do not commit any changes. Do not push or make pull requests.
 
-Just provide clear, simple, step-by-step example code only. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where and how it works. Do not skip over any details or steps. Make everything clear and apparent.
+Just provide clear, simple, step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear and apparent.
 
 Provide two examples of how to make each change of the required adjustment and for each change explain how it works. Also explain what the difference is between the two approaches and which is preferred and why.
 
@@ -125,13 +125,13 @@ Priority should be given to keeping code and functions consistent across the rep
 	echo "---------------------------------------"
 	echo ""
 
-	echo "Review the unit tests in $pull_req against the requirements in $ticket_issue and review what may need adjusting to meet all acceptance test criteria. do not overcomplicate any unit tests and keep things as simple and concise as they can be. Only use existing libraries in the requirements/requirements.txt. Do not import any new libraries. Provide the code needed to fix any issues using the criteria mentioned.
+	echo "Review the unit tests in $pull_req against the requirements in $ticket_issue and review what may need adjusting to meet all acceptance test criteria. Do not overcomplicate any unit tests and keep things as simple and concise as they can be. Only use existing libraries in the requirements/requirements.txt. Do not import any new libraries. Provide the code needed to fix any issues using the criteria mentioned.
 
 Do not add any extra steps. Stick to the ticket brief. Make use of any existing functions in the repo. Keep any changes in the same style as similar code found in the repo.
 
 Do not run any bash scripts. You can web fetch urls. Do not run anything and do not test anything. Do not make any code changes to any existing files. Do not download any files. Do not commit any changes. Do not push or make pull requests.
 
-Just provide clear, simple, step-by-step example code only. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where and how it works. Do not skip over any details or steps. Make everything clear and apparent.
+Just provide clear, simple, step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear and apparent.
 
 Provide two examples of how to make each change of the required adjustment and for each change explain how it works. Also explain what the difference is between the two approaches and which is preferred and why.
 
