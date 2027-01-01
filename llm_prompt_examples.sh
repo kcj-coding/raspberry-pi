@@ -44,7 +44,7 @@ Provide the simplest approach which requires the minimum amount of time, learnin
 
 Do not run any bash scripts. You can web fetch urls. Do not run anything and do not test anything. Do not make any code changes to any existing files. Do not download any files. Do not commit any changes. Do not push or make pull requests.
 
-Just provide clear, simple, step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear and apparent.
+Just provide clear, simple, well-explained step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear, obvious and apparent.
 
 Provide two examples of how to make each change of the required adjustment and for each change explain how it works. Also explain what the difference is between the two approaches and which is preferred and why.
 
@@ -62,7 +62,7 @@ Provide the simplest approach which requires the minimum amount of time, learnin
 
 Do not run any bash scripts. You can web fetch urls. Do not run anything and do not test anything. Do not make any code changes to any existing files. Do not download any files. Do not commit any changes. Do not push or make pull requests.
 
-Just provide clear, simple, step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear and apparent.
+Just provide clear, simple, well-explained step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear, obvious and apparent.
 
 Provide two examples of how to make each change of the required adjustment and for each change explain how it works. Also explain what the difference is between the two approaches and which is preferred and why.
 
@@ -80,7 +80,7 @@ Provide the simplest approach which requires the minimum amount of time, learnin
 
 Do not run any bash scripts. You can web fetch urls. Do not run anything and do not test anything. Do not make any code changes to any existing files. Do not download any files. Do not commit any changes. Do not push or make pull requests.
 
-Just provide clear, simple, step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear and apparent.
+Just provide clear, simple, well-explained step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear, obvious and apparent.
 
 Provide two examples of how to make each change of the required adjustment and for each change explain how it works. Also explain what the difference is between the two approaches and which is preferred and why.
 
@@ -104,7 +104,7 @@ Do not add any extra steps. Stick to the ticket brief. Make use of any existing 
 
 Do not run any bash scripts. You can web fetch urls. Do not run anything and do not test anything. Do not make any code changes to any existing files. Do not download any files. Do not commit any changes. Do not push or make pull requests.
 
-Just provide clear, simple, step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear and apparent.
+Just provide clear, simple, well-explained step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear, obvious and apparent.
 
 Provide two examples of how to make each change of the required adjustment and for each change explain how it works. Also explain what the difference is between the two approaches and which is preferred and why.
 
@@ -131,7 +131,7 @@ Do not add any extra steps. Stick to the ticket brief. Make use of any existing 
 
 Do not run any bash scripts. You can web fetch urls. Do not run anything and do not test anything. Do not make any code changes to any existing files. Do not download any files. Do not commit any changes. Do not push or make pull requests.
 
-Just provide clear, simple, step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear and apparent.
+Just provide clear, simple, well-explained step-by-step example code only and make it clear how each step relates to the last. I like having clear and detailed step-by-step instructions, with simple language and no ambiguity. Make it clear what to change, where, how it works and how it relates to the previous step. Do not skip over any details or steps. Make everything clear, obvious and apparent.
 
 Provide two examples of how to make each change of the required adjustment and for each change explain how it works. Also explain what the difference is between the two approaches and which is preferred and why.
 
